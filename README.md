@@ -5,7 +5,3 @@ I'm new to the stm32 world
 Interested in electronics, artificial intelligence, and open source.
 
 Exploring the intersection of hardware, software, and human creativity.
-
-<p align="left">
- <img src="https://komarev.com/ghpvc/?username=AgrumeStly&style=flat-square"/>
-</p>
