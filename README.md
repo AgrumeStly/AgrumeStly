@@ -1,13 +1,10 @@
-# Welcome to my github
 Hi there, I'm Daniel (AgrumeStly) Tian! <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="20px" height="20px">
 
- - ~~I'm new to the RaspberryPi world~~
- -  I'm new to the stm32 world
+I'm new to the stm32 world
 
-### agrume GitHub Analytics
-![agrume](https://github-readme-stats-eight-theta.vercel.app/api?username=AgrumeStly&show_icons=true&theme=nightowl&count_private=true)
+Interested in electronics, artificial intelligence, and open source.
 
-![agrume](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=AgrumeStly&layout=compact&langs_count=8&theme=nightowl)
+Exploring the intersection of hardware, software, and human creativity.
 
 <p align="left">
  <img src="https://komarev.com/ghpvc/?username=AgrumeStly&style=flat-square"/>
